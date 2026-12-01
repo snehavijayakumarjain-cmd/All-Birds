@@ -1,0 +1,53 @@
+<<<<<<< HEAD
+body{
+    margin: 35px;
+    background-color: rgb(232, 232, 239);
+    gap: 7px;
+    display:inline-flex;
+
+}
+
+.shoesimg{
+   
+    height: 450px;
+    width: 330px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-size: 100% 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    background-color: white; 
+    
+}
+.container{
+    position: absolute;
+    bottom: 310px;
+}
+=======
+body{
+    margin: 35px;
+    background-color: rgb(232, 232, 239);
+    gap: 7px;
+    display:inline-flex;
+
+}
+
+.shoesimg{
+   
+    height: 450px;
+    width: 330px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-size: 100% 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    background-color: white; 
+    
+}
+.container{
+    position: absolute;
+    bottom: 310px;
+}
+>>>>>>> b17129587847391472dc7f0d4b1b028dc6891eb8
